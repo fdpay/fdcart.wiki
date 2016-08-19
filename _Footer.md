@@ -1,1 +1,1 @@
-sdasasd
+powered by fdpay in assocaited with JB Group
