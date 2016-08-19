@@ -25,10 +25,16 @@ This is once time task once done you will never be asked for the same, So do it 
 
 ### Step 4
 
-As you case see your profile token has been generated, it will look some thing like 
+As you case see your profile, Seller Token has been generated, it will look some thing like this. 
 
 `cRUXRuIvMgNfVLHtDLfVY9dU6KJ55V+Mo2bubmLXMQYji/VXkzG0ZJeLkUBw==`
 
 Note: It is demo token for example, toke will be longer than this. This is required for e-commerce website.
 
 ### Step 5
+
+Now you can start your own website and collect payment online.
+
+for cart style we have written css so kindly include this code into head section of your html page.
+
+`<link rel="stylesheet" href="http://cdn.fdpay.in/scripts/v1/fd-cart.css">`
