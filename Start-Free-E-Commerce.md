@@ -47,14 +47,10 @@ Note : Simply copy + paste above code. (like how we include any other css into h
 As plugin is the extension of Jquery (extension of javascript by google) so we must need to include Jquery latest version before our plugin. 
 If you already have included Jquery then kindly ignore the same.
 
-
 `<script src="http://cdn.fdpay.in/script/v1/jquery.min.js"></script>
-
 <script 
     src="http://cdn.fdpay.in/script/v1/fdcart.js" 
     id="fd-pay" 
     fd-token="************* your token goes here ****************"
-></script>
-`
-
+></script>`
 
