@@ -38,3 +38,23 @@ Now you can start your own website and collect payment online.
 for cart style we have written css so kindly include this code into head section of your html page.
 
 `<link rel="stylesheet" href="http://cdn.fdpay.in/scripts/v1/fd-cart.css">`
+
+Note : Simply copy + paste above code. (like how we include any other css into html page.)
+
+
+### Step 6 
+
+As plugin is the extension of Jquery (extension of javascript by google) so we must need to include Jquery latest version before our plugin. 
+If you already have included Jquery then kindly ignore the same.
+
+
+`<script src="http://cdn.fdpay.in/script/v1/jquery.min.js"></script>
+
+<script 
+    src="http://cdn.fdpay.in/script/v1/fdcart.js" 
+    id="fd-pay" 
+    fd-token="************* your token goes here ****************"
+></script>
+`
+
+
