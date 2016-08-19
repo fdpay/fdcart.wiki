@@ -9,4 +9,4 @@ We offers few featured products in just free of coast :+1:
 4. Email Pay and SMS Pay, collect payment from sms and email.
 5. Easy Custom fd-contact form to get query from your website or web store.
 
-for more details logon to fdpay.in
+for more details logon to [fdpay.in](http://fdpay.in)
