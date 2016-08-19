@@ -3,7 +3,7 @@ Free Payment Solution for one and all, login to fdpay.in and start collecting pa
 It is not a payment solution, it is more than payment solution.
 We offers few featured products in just free of coast :+1: 
 
-1.** Free E-Commerce** website (With your own brand name)
+1. **Free E-Commerce** website (With your own brand name)
 2. Payment Collect on **what's up, twitter, facebook**, all kind of social groups.
 3. **Payment Button ** that can integrated in your blog and receive payment.
 4. Email Pay and SMS Pay, collect payment from sms and email.
