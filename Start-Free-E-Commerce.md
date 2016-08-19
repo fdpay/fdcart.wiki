@@ -5,3 +5,30 @@ Here is an overview of **fdcart**, how to download and use, basic templates and 
 We need you 5 mint to do following settings. 
 
 ### Step 1 
+
+You need to register yourself to http://fdpay.in 
+After filling the very basic form you might have received email. 
+Please use the same details to login to [fdpay](http://fdpay.in)
+
+### Step 2 
+
+You need to verify your mobile number to proceed further.
+After login in first time you will be asked for mobile verification and update your custom url.
+
+So follow the step and verify your mobile number (OTP based so keey your phone with you) and update your payment url.
+
+### Step 3
+
+Go to your profile section [My Profile](http://fdpay.in/#/profile)
+You need to activate your seller account to start with your free ecommerce website.
+This is once time task once done you will never be asked for the same, So do it fast .
+
+### Step 4
+
+As you case see your profile token has been generated, it will look some thing like 
+
+`cRUXRuIvMgNfVLHtDLfVY9dU6KJ55V+Mo2bubmLXMQYji/VXkzG0ZJeLkUBw==`
+
+Note: It is demo token for example, toke will be longer than this. This is required for e-commerce website.
+
+### Step 5
